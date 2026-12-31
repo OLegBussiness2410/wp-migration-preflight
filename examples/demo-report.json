@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "backups": [
+      {
+        "complete": true,
+        "entries": 1,
+        "expanded_bytes": 39,
+        "format": "zip",
+        "index": 1,
+        "verified_entries": 1
+      },
+      {
+        "complete": true,
+        "entries": 1,
+        "expanded_bytes": 58,
+        "format": "gzip",
+        "index": 2,
+        "verified_entries": 1
+      }
+    ],
+    "wxr": {
+      "attachment_paths": 1,
+      "content_refs_checked": 1,
+      "duplicate_content_groups": 0,
+      "hashed_files": 1,
+      "items": 2,
+      "local_media_checked": 1,
+      "local_media_missing": 0,
+      "local_media_present": 1,
+      "types": {
+        "attachment": 1,
+        "post": 1
+      }
+    }
+  },
+  "counts": {},
+  "findings": [],
+  "omitted_findings": 0,
+  "schema": 1,
+  "status": "pass",
+  "version": "0.1.0"
+}
