@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+demo/
+private/
+reports/
+*.zip
+*.gz
+*.sql
+*.xml
+*.sqlite*
+.env*
+demo-verify/
